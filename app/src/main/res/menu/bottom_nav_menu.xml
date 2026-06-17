@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_wallet"
+        android:icon="@drawable/carteira"
+        android:title="Carteira" />
+    <item
+        android:id="@+id/nav_market"
+        android:icon="@drawable/despesas"
+        android:title="Mercado" />
+    <item
+        android:id="@+id/nav_trade"
+        android:icon="@drawable/trade"
+        android:title="Trade" />
+    <item
+        android:id="@+id/nav_futures"
+        android:icon="@drawable/renda"
+        android:title="Rendimentos" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/foto_perfil"
+        android:title="Perfil" />
+</menu>
